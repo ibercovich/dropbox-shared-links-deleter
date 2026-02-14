@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Dropbox Link Bulk Deleter",
+  "version": "1.0",
+  "description": "Automatically deletes all shared view links on the Dropbox shared links page.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "Delete all Dropbox shared links"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
